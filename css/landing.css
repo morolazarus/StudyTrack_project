@@ -1,1 +1,253 @@
-/* Landing page-specific styles will be added next. */
+
+/* =================================
+   STUDYTRACK HERO SECTION
+================================= */
+
+.hero {
+    width: 100%;
+    min-height: 85vh;
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 55px;
+
+    padding: 65px 7%;
+
+    background:
+        radial-gradient(
+            circle at 80% 20%,
+            rgba(96, 165, 250, 0.22),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 10% 90%,
+            rgba(191, 219, 254, 0.55),
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #EAF3FF,
+            #DCEBFA,
+            #F4F8FF
+        );
+
+    overflow: hidden;
+}
+
+/* =================================
+   HERO TEXT
+================================= */
+
+.hero-content {
+    flex: 1;
+    max-width: 560px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-label {
+    display: inline-block;
+
+    color: #2563EB;
+    background: rgba(255, 255, 255, 0.75);
+
+    border: 1px solid rgba(37, 99, 235, 0.15);
+    padding: 9px 16px;
+    border-radius: 30px;
+
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.hero-content h1 {
+    font-size: clamp(40px, 5vw, 60px);
+    line-height: 1.12;
+
+    color: #173B68;
+    letter-spacing: -2px;
+
+    margin: 25px 0 20px;
+}
+
+.hero-content h1 span {
+    color: #2563EB;
+}
+
+.hero-content p {
+    color: #536B89;
+    font-size: 17px;
+    line-height: 1.8;
+
+    max-width: 510px;
+    margin-bottom: 30px;
+}
+
+/* =================================
+   HERO BUTTONS
+================================= */
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.hero-primary,
+.hero-secondary {
+    text-decoration: none;
+    padding: 14px 24px;
+    border-radius: 10px;
+
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.hero-primary {
+    color: white;
+    background: linear-gradient(
+        135deg,
+        #2563EB,
+        #3B82F6
+    );
+
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.22);
+}
+
+.hero-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(37, 99, 235, 0.3);
+}
+
+.hero-secondary {
+    color: #2563EB;
+    background: rgba(255, 255, 255, 0.55);
+
+    border: 1px solid rgba(37, 99, 235, 0.25);
+}
+
+.hero-secondary:hover {
+    background: white;
+}
+
+.hero-note {
+    margin-top: 25px;
+    color: #7186A0;
+    font-size: 13px;
+}
+
+/* =================================
+   HERO IMAGE AREA
+================================= */
+
+.hero-visual {
+    flex: 1;
+    min-width: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+}
+
+/* Glass container */
+
+.hero-image-container {
+    width: 100%;
+    max-width: 490px;
+    height: 430px;
+
+    padding: 14px;
+    box-sizing: border-box;
+
+    background: rgba(255, 255, 255, 0.42);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 30px;
+
+    box-shadow:
+        0 25px 60px rgba(37, 99, 235, 0.13),
+        inset 0 1px 1px rgba(255, 255, 255, 0.8);
+}
+
+.hero-image {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    border-radius: 22px;
+    display: block;
+}
+
+/* =================================
+   TABLET
+================================= */
+
+@media (max-width: 900px) {
+    .hero {
+        gap: 30px;
+        padding: 55px 5%;
+    }
+
+    .hero-content h1 {
+        font-size: 43px;
+    }
+
+    .hero-image-container {
+        height: 350px;
+    }
+}
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+
+        padding: 55px 5%;
+        gap: 40px;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .hero-content p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-visual {
+        width: 100%;
+    }
+
+    .hero-image-container {
+        max-width: 420px;
+        height: 320px;
+    }
+}
+
+@media (max-width: 400px) {
+    .hero-content h1 {
+        font-size: 35px;
+    }
+
+    .hero-image-container {
+        height: 260px;
+    }
+}

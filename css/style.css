@@ -1,1 +1,221 @@
-/* StudyTrack shared styles — we will build the landing page next. */
+
+/* =========================================
+   STUDYTRACK - SHARED STYLES
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #EAF3FF;
+}
+
+/* =========================================
+   NAVBAR
+========================================= */
+
+.navbar {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 15px 7%;
+
+    background: rgba(23, 59, 104, 0.94);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    border-bottom: 1px solid rgba(255,255,255,0.12);
+    box-shadow: 0 4px 20px rgba(23,59,104,0.12);
+
+    position: relative;
+    z-index: 100;
+}
+
+/* =========================================
+   LOGO
+========================================= */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+.logo-icon {
+    width: 44px;
+    height: 44px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(59,130,246,0.18);
+    border: 1px solid rgba(147,197,253,0.35);
+    border-radius: 12px;
+}
+
+.logo-icon img {
+    width: 29px;
+    height: 29px;
+    object-fit: contain;
+}
+
+.logo-name {
+    font-size: 23px;
+    font-weight: 750;
+    letter-spacing: -0.7px;
+    color: #FFFFFF;
+}
+
+.logo-name::after {
+    content: ".";
+    color: #38BDF8;
+}
+
+/* =========================================
+   DESKTOP NAVIGATION
+========================================= */
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    flex: 1;
+    margin-left: 60px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #DCEBFA;
+    font-size: 15px;
+    font-weight: 500;
+
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #60A5FA;
+}
+
+/* =========================================
+   NAVIGATION BUTTONS
+========================================= */
+
+.nav-buttons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.sign-in {
+    text-decoration: none;
+    color: #FFFFFF;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.sign-in:hover {
+    color: #60A5FA;
+}
+
+.get-started {
+    display: inline-block;
+    text-decoration: none;
+
+    background: linear-gradient(
+        135deg,
+        #2563EB,
+        #38BDF8
+    );
+
+    color: #FFFFFF;
+    padding: 12px 22px;
+    border-radius: 9px;
+
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.get-started:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 7px 18px rgba(37,99,235,0.3);
+}
+
+/* =========================================
+   HAMBURGER MENU
+========================================= */
+
+.menu-toggle {
+    display: none;
+
+    background: none;
+    border: none;
+
+    font-size: 28px;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+
+/* =========================================
+   MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        padding: 13px 5%;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-menu {
+        display: none;
+
+        width: 100%;
+        flex: none;
+
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+
+        margin-left: 0;
+        padding: 25px 0 10px;
+    }
+
+    .nav-menu.active {
+        display: flex;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        gap: 22px;
+    }
+
+    .nav-buttons {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
